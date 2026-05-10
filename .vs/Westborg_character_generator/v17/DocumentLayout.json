@@ -1,0 +1,343 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\samue\\source\\repos\\Westborg_character_generator\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E0287BD3-27E9-46B1-AF0D-296FF4135928}|Westborg_character_generator\\Westborg_character_generator.csproj|c:\\users\\samue\\source\\repos\\westborg_character_generator\\westborg_character_generator\\pages\\charactercreator.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E0287BD3-27E9-46B1-AF0D-296FF4135928}|Westborg_character_generator\\Westborg_character_generator.csproj|solutionrelative:westborg_character_generator\\pages\\charactercreator.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0287BD3-27E9-46B1-AF0D-296FF4135928}|Westborg_character_generator\\Westborg_character_generator.csproj|c:\\users\\samue\\source\\repos\\westborg_character_generator\\westborg_character_generator\\pages\\_host.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E0287BD3-27E9-46B1-AF0D-296FF4135928}|Westborg_character_generator\\Westborg_character_generator.csproj|solutionrelative:westborg_character_generator\\pages\\_host.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0287BD3-27E9-46B1-AF0D-296FF4135928}|Westborg_character_generator\\Westborg_character_generator.csproj|c:\\users\\samue\\source\\repos\\westborg_character_generator\\westborg_character_generator\\shared\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E0287BD3-27E9-46B1-AF0D-296FF4135928}|Westborg_character_generator\\Westborg_character_generator.csproj|solutionrelative:westborg_character_generator\\shared\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0287BD3-27E9-46B1-AF0D-296FF4135928}|Westborg_character_generator\\Westborg_character_generator.csproj|c:\\users\\samue\\source\\repos\\westborg_character_generator\\westborg_character_generator\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E0287BD3-27E9-46B1-AF0D-296FF4135928}|Westborg_character_generator\\Westborg_character_generator.csproj|solutionrelative:westborg_character_generator\\_imports.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0287BD3-27E9-46B1-AF0D-296FF4135928}|Westborg_character_generator\\Westborg_character_generator.csproj|c:\\users\\samue\\source\\repos\\westborg_character_generator\\westborg_character_generator\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E0287BD3-27E9-46B1-AF0D-296FF4135928}|Westborg_character_generator\\Westborg_character_generator.csproj|solutionrelative:westborg_character_generator\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0287BD3-27E9-46B1-AF0D-296FF4135928}|Westborg_character_generator\\Westborg_character_generator.csproj|c:\\users\\samue\\source\\repos\\westborg_character_generator\\westborg_character_generator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0287BD3-27E9-46B1-AF0D-296FF4135928}|Westborg_character_generator\\Westborg_character_generator.csproj|solutionrelative:westborg_character_generator\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0287BD3-27E9-46B1-AF0D-296FF4135928}|Westborg_character_generator\\Westborg_character_generator.csproj|c:\\users\\samue\\source\\repos\\westborg_character_generator\\westborg_character_generator\\data\\character.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0287BD3-27E9-46B1-AF0D-296FF4135928}|Westborg_character_generator\\Westborg_character_generator.csproj|solutionrelative:westborg_character_generator\\data\\character.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0287BD3-27E9-46B1-AF0D-296FF4135928}|Westborg_character_generator\\Westborg_character_generator.csproj|c:\\users\\samue\\source\\repos\\westborg_character_generator\\westborg_character_generator\\data\\clothes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0287BD3-27E9-46B1-AF0D-296FF4135928}|Westborg_character_generator\\Westborg_character_generator.csproj|solutionrelative:westborg_character_generator\\data\\clothes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0287BD3-27E9-46B1-AF0D-296FF4135928}|Westborg_character_generator\\Westborg_character_generator.csproj|c:\\users\\samue\\source\\repos\\westborg_character_generator\\westborg_character_generator\\data\\archetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0287BD3-27E9-46B1-AF0D-296FF4135928}|Westborg_character_generator\\Westborg_character_generator.csproj|solutionrelative:westborg_character_generator\\data\\archetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0287BD3-27E9-46B1-AF0D-296FF4135928}|Westborg_character_generator\\Westborg_character_generator.csproj|c:\\users\\samue\\source\\repos\\westborg_character_generator\\westborg_character_generator\\pages\\counter.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E0287BD3-27E9-46B1-AF0D-296FF4135928}|Westborg_character_generator\\Westborg_character_generator.csproj|solutionrelative:westborg_character_generator\\pages\\counter.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0287BD3-27E9-46B1-AF0D-296FF4135928}|Westborg_character_generator\\Westborg_character_generator.csproj|c:\\users\\samue\\source\\repos\\westborg_character_generator\\westborg_character_generator\\data\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0287BD3-27E9-46B1-AF0D-296FF4135928}|Westborg_character_generator\\Westborg_character_generator.csproj|solutionrelative:westborg_character_generator\\data\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0287BD3-27E9-46B1-AF0D-296FF4135928}|Westborg_character_generator\\Westborg_character_generator.csproj|c:\\users\\samue\\source\\repos\\westborg_character_generator\\westborg_character_generator\\shared\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E0287BD3-27E9-46B1-AF0D-296FF4135928}|Westborg_character_generator\\Westborg_character_generator.csproj|solutionrelative:westborg_character_generator\\shared\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0287BD3-27E9-46B1-AF0D-296FF4135928}|Westborg_character_generator\\Westborg_character_generator.csproj|c:\\users\\samue\\source\\repos\\westborg_character_generator\\westborg_character_generator\\shared\\surveyprompt.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E0287BD3-27E9-46B1-AF0D-296FF4135928}|Westborg_character_generator\\Westborg_character_generator.csproj|solutionrelative:westborg_character_generator\\shared\\surveyprompt.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0287BD3-27E9-46B1-AF0D-296FF4135928}|Westborg_character_generator\\Westborg_character_generator.csproj|c:\\users\\samue\\source\\repos\\westborg_character_generator\\westborg_character_generator\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E0287BD3-27E9-46B1-AF0D-296FF4135928}|Westborg_character_generator\\Westborg_character_generator.csproj|solutionrelative:westborg_character_generator\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0287BD3-27E9-46B1-AF0D-296FF4135928}|Westborg_character_generator\\Westborg_character_generator.csproj|c:\\users\\samue\\source\\repos\\westborg_character_generator\\westborg_character_generator\\pages\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E0287BD3-27E9-46B1-AF0D-296FF4135928}|Westborg_character_generator\\Westborg_character_generator.csproj|solutionrelative:westborg_character_generator\\pages\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0287BD3-27E9-46B1-AF0D-296FF4135928}|Westborg_character_generator\\Westborg_character_generator.csproj|c:\\users\\samue\\source\\repos\\westborg_character_generator\\westborg_character_generator\\pages\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E0287BD3-27E9-46B1-AF0D-296FF4135928}|Westborg_character_generator\\Westborg_character_generator.csproj|solutionrelative:westborg_character_generator\\pages\\index.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0287BD3-27E9-46B1-AF0D-296FF4135928}|Westborg_character_generator\\Westborg_character_generator.csproj|c:\\users\\samue\\source\\repos\\westborg_character_generator\\westborg_character_generator\\pages\\fetchdata.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E0287BD3-27E9-46B1-AF0D-296FF4135928}|Westborg_character_generator\\Westborg_character_generator.csproj|solutionrelative:westborg_character_generator\\pages\\fetchdata.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0287BD3-27E9-46B1-AF0D-296FF4135928}|Westborg_character_generator\\Westborg_character_generator.csproj|c:\\users\\samue\\source\\repos\\westborg_character_generator\\westborg_character_generator\\data\\weapon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0287BD3-27E9-46B1-AF0D-296FF4135928}|Westborg_character_generator\\Westborg_character_generator.csproj|solutionrelative:westborg_character_generator\\data\\weapon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0287BD3-27E9-46B1-AF0D-296FF4135928}|Westborg_character_generator\\Westborg_character_generator.csproj|c:\\users\\samue\\source\\repos\\westborg_character_generator\\westborg_character_generator\\data\\weatherforecastservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0287BD3-27E9-46B1-AF0D-296FF4135928}|Westborg_character_generator\\Westborg_character_generator.csproj|solutionrelative:westborg_character_generator\\data\\weatherforecastservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CharacterCreator.razor",
+              "DocumentMoniker": "C:\\Users\\samue\\source\\repos\\Westborg_character_generator\\Westborg_character_generator\\Pages\\CharacterCreator.razor",
+              "RelativeDocumentMoniker": "Westborg_character_generator\\Pages\\CharacterCreator.razor",
+              "ToolTip": "C:\\Users\\samue\\source\\repos\\Westborg_character_generator\\Westborg_character_generator\\Pages\\CharacterCreator.razor",
+              "RelativeToolTip": "Westborg_character_generator\\Pages\\CharacterCreator.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-09T23:26:51.619Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "C:\\Users\\samue\\source\\repos\\Westborg_character_generator\\Westborg_character_generator\\Shared\\MainLayout.razor",
+              "RelativeDocumentMoniker": "Westborg_character_generator\\Shared\\MainLayout.razor",
+              "ToolTip": "C:\\Users\\samue\\source\\repos\\Westborg_character_generator\\Westborg_character_generator\\Shared\\MainLayout.razor",
+              "RelativeToolTip": "Westborg_character_generator\\Shared\\MainLayout.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-09T23:24:55.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_Imports.razor",
+              "DocumentMoniker": "C:\\Users\\samue\\source\\repos\\Westborg_character_generator\\Westborg_character_generator\\_Imports.razor",
+              "RelativeDocumentMoniker": "Westborg_character_generator\\_Imports.razor",
+              "ToolTip": "C:\\Users\\samue\\source\\repos\\Westborg_character_generator\\Westborg_character_generator\\_Imports.razor",
+              "RelativeToolTip": "Westborg_character_generator\\_Imports.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-09T23:24:46.475Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "App.razor",
+              "DocumentMoniker": "C:\\Users\\samue\\source\\repos\\Westborg_character_generator\\Westborg_character_generator\\App.razor",
+              "RelativeDocumentMoniker": "Westborg_character_generator\\App.razor",
+              "ToolTip": "C:\\Users\\samue\\source\\repos\\Westborg_character_generator\\Westborg_character_generator\\App.razor",
+              "RelativeToolTip": "Westborg_character_generator\\App.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-09T23:24:44.468Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Clothes.cs",
+              "DocumentMoniker": "C:\\Users\\samue\\source\\repos\\Westborg_character_generator\\Westborg_character_generator\\Data\\Clothes.cs",
+              "RelativeDocumentMoniker": "Westborg_character_generator\\Data\\Clothes.cs",
+              "ToolTip": "C:\\Users\\samue\\source\\repos\\Westborg_character_generator\\Westborg_character_generator\\Data\\Clothes.cs",
+              "RelativeToolTip": "Westborg_character_generator\\Data\\Clothes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T23:14:19.873Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Weapon.cs",
+              "DocumentMoniker": "C:\\Users\\samue\\source\\repos\\Westborg_character_generator\\Westborg_character_generator\\Data\\Weapon.cs",
+              "RelativeDocumentMoniker": "Westborg_character_generator\\Data\\Weapon.cs",
+              "ToolTip": "C:\\Users\\samue\\source\\repos\\Westborg_character_generator\\Westborg_character_generator\\Data\\Weapon.cs",
+              "RelativeToolTip": "Westborg_character_generator\\Data\\Weapon.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T23:08:02.152Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Archetype.cs",
+              "DocumentMoniker": "C:\\Users\\samue\\source\\repos\\Westborg_character_generator\\Westborg_character_generator\\Data\\Archetype.cs",
+              "RelativeDocumentMoniker": "Westborg_character_generator\\Data\\Archetype.cs",
+              "ToolTip": "C:\\Users\\samue\\source\\repos\\Westborg_character_generator\\Westborg_character_generator\\Data\\Archetype.cs",
+              "RelativeToolTip": "Westborg_character_generator\\Data\\Archetype.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T22:54:21.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\samue\\source\\repos\\Westborg_character_generator\\Westborg_character_generator\\Program.cs",
+              "RelativeDocumentMoniker": "Westborg_character_generator\\Program.cs",
+              "ToolTip": "C:\\Users\\samue\\source\\repos\\Westborg_character_generator\\Westborg_character_generator\\Program.cs",
+              "RelativeToolTip": "Westborg_character_generator\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACQAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T22:38:31.285Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Counter.razor",
+              "DocumentMoniker": "C:\\Users\\samue\\source\\repos\\Westborg_character_generator\\Westborg_character_generator\\Pages\\Counter.razor",
+              "RelativeDocumentMoniker": "Westborg_character_generator\\Pages\\Counter.razor",
+              "ToolTip": "C:\\Users\\samue\\source\\repos\\Westborg_character_generator\\Westborg_character_generator\\Pages\\Counter.razor",
+              "RelativeToolTip": "Westborg_character_generator\\Pages\\Counter.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-09T22:38:42.173Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\samue\\source\\repos\\Westborg_character_generator\\Westborg_character_generator\\Data\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "Westborg_character_generator\\Data\\WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\samue\\source\\repos\\Westborg_character_generator\\Westborg_character_generator\\Data\\WeatherForecast.cs",
+              "RelativeToolTip": "Westborg_character_generator\\Data\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T22:38:25.776Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Character.cs",
+              "DocumentMoniker": "C:\\Users\\samue\\source\\repos\\Westborg_character_generator\\Westborg_character_generator\\Data\\Character.cs",
+              "RelativeDocumentMoniker": "Westborg_character_generator\\Data\\Character.cs",
+              "ToolTip": "C:\\Users\\samue\\source\\repos\\Westborg_character_generator\\Westborg_character_generator\\Data\\Character.cs",
+              "RelativeToolTip": "Westborg_character_generator\\Data\\Character.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T22:48:22.219Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Host.cshtml",
+              "DocumentMoniker": "C:\\Users\\samue\\source\\repos\\Westborg_character_generator\\Westborg_character_generator\\Pages\\_Host.cshtml",
+              "RelativeDocumentMoniker": "Westborg_character_generator\\Pages\\_Host.cshtml",
+              "ToolTip": "C:\\Users\\samue\\source\\repos\\Westborg_character_generator\\Westborg_character_generator\\Pages\\_Host.cshtml",
+              "RelativeToolTip": "Westborg_character_generator\\Pages\\_Host.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-09T22:38:33.733Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.razor",
+              "DocumentMoniker": "C:\\Users\\samue\\source\\repos\\Westborg_character_generator\\Westborg_character_generator\\Pages\\Index.razor",
+              "RelativeDocumentMoniker": "Westborg_character_generator\\Pages\\Index.razor",
+              "ToolTip": "C:\\Users\\samue\\source\\repos\\Westborg_character_generator\\Westborg_character_generator\\Pages\\Index.razor",
+              "RelativeToolTip": "Westborg_character_generator\\Pages\\Index.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-09T23:12:26.729Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\Users\\samue\\source\\repos\\Westborg_character_generator\\Westborg_character_generator\\Shared\\NavMenu.razor",
+              "RelativeDocumentMoniker": "Westborg_character_generator\\Shared\\NavMenu.razor",
+              "ToolTip": "C:\\Users\\samue\\source\\repos\\Westborg_character_generator\\Westborg_character_generator\\Shared\\NavMenu.razor",
+              "RelativeToolTip": "Westborg_character_generator\\Shared\\NavMenu.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-09T23:25:00.401Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\samue\\source\\repos\\Westborg_character_generator\\Westborg_character_generator\\appsettings.json",
+              "RelativeDocumentMoniker": "Westborg_character_generator\\appsettings.json",
+              "ToolTip": "C:\\Users\\samue\\source\\repos\\Westborg_character_generator\\Westborg_character_generator\\appsettings.json",
+              "RelativeToolTip": "Westborg_character_generator\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-09T23:26:17.421Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SurveyPrompt.razor",
+              "DocumentMoniker": "C:\\Users\\samue\\source\\repos\\Westborg_character_generator\\Westborg_character_generator\\Shared\\SurveyPrompt.razor",
+              "RelativeDocumentMoniker": "Westborg_character_generator\\Shared\\SurveyPrompt.razor",
+              "ToolTip": "C:\\Users\\samue\\source\\repos\\Westborg_character_generator\\Westborg_character_generator\\Shared\\SurveyPrompt.razor",
+              "RelativeToolTip": "Westborg_character_generator\\Shared\\SurveyPrompt.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-09T23:26:24.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "WeatherForecastService.cs",
+              "DocumentMoniker": "C:\\Users\\samue\\source\\repos\\Westborg_character_generator\\Westborg_character_generator\\Data\\WeatherForecastService.cs",
+              "RelativeDocumentMoniker": "Westborg_character_generator\\Data\\WeatherForecastService.cs",
+              "ToolTip": "C:\\Users\\samue\\source\\repos\\Westborg_character_generator\\Westborg_character_generator\\Data\\WeatherForecastService.cs",
+              "RelativeToolTip": "Westborg_character_generator\\Data\\WeatherForecastService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T22:41:24.509Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "FetchData.razor",
+              "DocumentMoniker": "C:\\Users\\samue\\source\\repos\\Westborg_character_generator\\Westborg_character_generator\\Pages\\FetchData.razor",
+              "RelativeDocumentMoniker": "Westborg_character_generator\\Pages\\FetchData.razor",
+              "ToolTip": "C:\\Users\\samue\\source\\repos\\Westborg_character_generator\\Westborg_character_generator\\Pages\\FetchData.razor",
+              "RelativeToolTip": "Westborg_character_generator\\Pages\\FetchData.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-09T22:40:12.797Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\samue\\source\\repos\\Westborg_character_generator\\Westborg_character_generator\\Pages\\Error.cshtml",
+              "RelativeDocumentMoniker": "Westborg_character_generator\\Pages\\Error.cshtml",
+              "ToolTip": "C:\\Users\\samue\\source\\repos\\Westborg_character_generator\\Westborg_character_generator\\Pages\\Error.cshtml",
+              "RelativeToolTip": "Westborg_character_generator\\Pages\\Error.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-09T22:38:35.407Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

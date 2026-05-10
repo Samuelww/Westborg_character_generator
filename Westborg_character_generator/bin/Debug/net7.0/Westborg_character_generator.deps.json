@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v7.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v7.0": {
+      "Westborg_character_generator/1.0.0": {
+        "runtime": {
+          "Westborg_character_generator.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Westborg_character_generator/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
